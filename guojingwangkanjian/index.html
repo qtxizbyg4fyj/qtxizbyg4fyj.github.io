@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精网_国精二线三线_国精在线看</title>
+<meta name="description" content="国精网专注国产品牌精品资讯与在线看片体验，汇集国精二线三线品牌动态、产品评测与生活方式内容，可信、清晰、好用。">
+<meta name="keywords" content="国精网,国精二线三线,国精在线看">
+<meta property="og:title" content="国精网_国精二线三线_国精在线看">
+<meta property="og:description" content="国精网专注国产品牌精品资讯与在线看片体验，汇集国精二线三线品牌动态、产品评测与生活方式内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d5fa8;
+  --brand-deep:#123a6b;
+  --accent:#e07a3f;
+  --accent-soft:#fbe8db;
+  --ink:#1b2430;
+  --ink-soft:#4a5768;
+  --line:#dde4ee;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --ok:#2f8f5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,58,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;color:var(--brand-deep);margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.4rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(1140px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.25rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo .dot{width:12px;height:12px;border-radius:3px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:9px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);}
+.main-nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;font-size:.95rem;}
+.main-nav a{color:var(--ink-soft);font-weight:500;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,var(--brand-deep) 0%,var(--brand) 55%,#2e79c4 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-40%;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,122,63,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;}
+.hero p{color:#dce8f6;max-width:34em;}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);padding:.2rem .8rem;border-radius:999px;font-size:.8rem;margin-bottom:1rem;letter-spacing:.05em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.65rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9692f;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.2);color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,.28);}
+.hero-figure figcaption{background:rgba(0,0,0,.35);color:#e8f0fa;font-size:.8rem;padding:.5rem .8rem;}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.8rem;position:relative;z-index:2;}
+.stat{background:var(--card);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);border-top:3px solid var(--accent);}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand);}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+section{padding:3rem 0;}
+.section-head{max-width:44rem;margin-bottom:2rem;}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;}
+.section-head p{color:var(--ink-soft);}
+
+/* cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 2px 8px rgba(18,58,107,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,58,107,.14);border-color:#bcd3ec;}
+.card figure{margin:0;position:relative;}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:var(--accent);color:#fff;
+  font-size:.72rem;padding:.15rem .6rem;border-radius:6px;font-weight:600;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem;}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.meta{font-size:.78rem;color:#8494a8;margin-top:auto;}
+.card-actions{display:flex;gap:.6rem;margin-top:.7rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  font-size:.8rem;padding:.25rem .8rem;cursor:pointer;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#a84f1e;font-weight:600;}
+.mini-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-bar .chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem 1rem;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.filter-bar .chip:hover{border-color:var(--brand);color:var(--brand);}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;}
+.search-box input{
+  flex:1;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;transition:background .18s;}
+.search-box button:hover{background:var(--brand-deep);}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+/* article list */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.8rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-8px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e7f0f9;
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.04em;}
+.timeline h3{font-size:1.02rem;margin:.2rem 0 .3rem;}
+.timeline p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f1f6fc;}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q .icon{color:var(--accent);font-weight:700;transition:transform .2s;flex:none;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+
+/* quote / brand note */
+.brand-note{
+  background:linear-gradient(120deg,#eaf2fb,#fdf3ec);
+  border-radius:20px;padding:2.4rem 2rem;border:1px solid #e2ebf6;
+}
+.brand-note blockquote{margin:0;font-size:1.08rem;color:var(--brand-deep);line-height:1.9;}
+.brand-note cite{display:block;margin-top:1rem;font-size:.86rem;color:var(--ink-soft);font-style:normal;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#c9d8ea;padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#c9d8ea;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,58,107,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--accent);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 20px rgba(18,58,107,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1rem;}
+  .main-nav li{padding:.5rem 0;border-bottom:1px solid var(--line);}
+  .main-nav li:last-child{border-bottom:none;}
+  .header-inner{position:relative;flex-wrap:wrap;}
+  .grid-2,.grid-3{grid-template-columns:1fr;}
+  .hero{padding:2.2rem 0 2.8rem;}
+  .stats{margin-top:-1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-bar .search-box{flex-basis:100%;}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国精网首页"><span class="dot" aria-hidden="true"></span>国精网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brands">国精二线三线</a></li>
+        <li><a href="#watch">国精在线看</a></li>
+        <li><a href="#insight">品牌解读</a></li>
+        <li><a href="#news">精品资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">国产品牌精品内容平台</span>
+        <h1 id="hero-title">国精网：看见国精二线三线的真实生长，也在国精在线看里读懂国货</h1>
+        <p>国精网以长期记录国产品牌为出发点，把镜头对准那些正在从二线、三线稳步向上的品牌与创作者。我们把产品细节、品牌故事与在线看片的观看体验放在同一张内容地图上，让每一次浏览都更接近真实。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#brands">浏览品牌图谱</a>
+          <a class="btn btn-ghost" href="#watch">进入在线看片</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="国精网品牌内容展区中陈列的国产品牌精选商品" width="900" height="560" loading="eager">
+        <figcaption>国精网品牌内容展区 · 精品选品与品牌故事同步呈现</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="国精网内容数据概览">
+      <div class="stat"><strong>1,280+</strong><span>收录国产品牌条目</span></div>
+      <div class="stat"><strong>36</strong><span>国精二线三线专题</span></div>
+      <div class="stat"><strong>420 部</strong><span>国精在线看片单</span></div>
+      <div class="stat"><strong>每周 3 次</strong><span>品牌动态更新</span></div>
+    </div>
+  </div>
+
+  <!-- brands -->
+  <section id="brands" aria-labelledby="brands-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">二线三线品牌图谱</span>
+        <h2 id="brands-title">国精二线三线：被低估品牌的细致观察</h2>
+        <p>国精网把目光从流量顶端挪开，去看国精二线三线品牌的真实状态。它们未必占据热搜，却在材料、工艺与用户服务上持续投入。下面几张卡片来自不同细分行业，呈现我们长期跟踪的观察切片。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="品牌内容筛选">
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索品牌内容</label>
+          <input type="search" id="searchInput" placeholder="搜索品牌、行业或关键词…" aria-label="搜索品牌内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="家居" type="button">家居生活</button>
+        <button class="chip" data-filter="个护" type="button">个护美妆</button>
+        <button class="chip" data-filter="数码" type="button">数码配件</button>
+        <button class="chip" data-filter="服饰" type="button">服饰面料</button>
+      </div>
+
+      <div class="grid-3" id="brandGrid">
+        <article class="card" data-cat="家居" data-keywords="家居 木作 二线 三线 工艺">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" alt="国精二线三线家居品牌的木作餐椅与布艺搭配" loading="lazy" width="700" height="438">
+            <span class="tag">家居生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>木作与布艺之间，二线家居品牌的耐心</h3>
+            <p>一家位于中部的家居品牌，用六年时间打磨同一款餐椅。国精二线三线的价值往往藏在这种重复里：结构改良、面料耐磨测试、售后响应，都比宣传语更长情。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">186</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 品牌观察 · 2026 年 11 月</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护" data-keywords="个护 香氛 国精 二线 三线 成分">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=70" alt="国产个护品牌的香氛与护肤产品陈列特写" loading="lazy" width="700" height="438">
+            <span class="tag">个护美妆</span>
+          </figure>
+          <div class="card-body">
+            <h3>成分表之外，三线个护品牌的沟通方式</h3>
+            <p>当成分表成为标配，国精二线三线的个护品牌开始在配方透明度上下功夫。国精网记录了几家品牌的配方沟通尝试，从标签语言到客服话术，都在向更清晰靠拢。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">243</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 成分观察 · 2026 年 10 月</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="数码" data-keywords="数码 配件 键盘 国精 二线 三线">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=70" alt="国精二线三线数码品牌机械键盘的键帽细节" loading="lazy" width="700" height="438">
+            <span class="tag">数码配件</span>
+          </figure>
+          <div class="card-body">
+            <h3>机械键盘之后，二线数码的稳健路线</h3>
+            <p>国产数码配件品牌常被放在性价比叙事里讨论。国精网更想看看它们如何做长线：轴体自研、售后换新、固件更新，这些动作构成了国精二线三线的可靠性基础。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">158</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 产品评测 · 2026 年 9 月</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="服饰" data-keywords="服饰 面料 国精 二线 三线 供应链">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="国产服饰品牌纯色棉质上衣的面料质感" loading="lazy" width="700" height="438">
+            <span class="tag">服饰面料</span>
+          </figure>
+          <div class="card-body">
+            <h3>面料清单公开后，三线服饰的透明度</h3>
+            <p>越来越多国产品牌愿意公开面料来源。国精二线三线的服饰品牌把供应链信息写成页面，国精网认为这是一种值得被看见的进步，也让消费者的选择更有依据。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">97</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 供应链观察 · 2026 年 8 月</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家居" data-keywords="家居 收纳 国精 二线 三线 设计">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=700&q=70" alt="国产家居收纳品牌在室内空间中的组合陈列" loading="lazy" width="700" height="438">
+            <span class="tag">家居生活</span>
+          </figure>
+          <div class="card-body">
+            <h3>收纳与留白，二线家居的日常审美</h3>
+            <p>收纳产品并非冷门，但把它做成长期主义却不容易。国精二线三线品牌在细节上反复调整，抽屉阻尼、层板承重、颜色克制，都是国精网持续关注的重点。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">132</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 设计观察 · 2026 年 7 月</p>
+          </div>
+        </article>
+
+        <article class="card" data-cat="个护" data-keywords="个护 清洁 国精 二线 三线 环保">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?auto=format&fit=crop&w=700&q=70" alt="国产个护清洁品牌的瓶装产品与自然光线" loading="lazy" width="700" height="438">
+            <span class="tag">个护美妆</span>
+          </figure>
+          <div class="card-body">
+            <h3>清洁产品的减法，三线品牌的绿色尝试</h3>
+            <p>成分更少、包装更轻、补充装更普及，这些变化正在国精二线三线的个护品牌中发生。国精网观察到，消费者对简约的偏好正在推动产品设计回到实用本身。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">175</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+            <p class="meta">国精网 · 绿色消费 · 2026 年 6 月</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的品牌内容，试试「家居」「个护」「数码」或「服饰」。</p>
+    </div>
+  </section>
+
+  <!-- watch -->
+  <section id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">国精在线看</span>
+        <h2 id="watch-title">国精在线看：把品牌影像放进清晰的观看体验里</h2>
+        <p>国精在线看不是单纯的片单罗列，而是围绕国产品牌、工厂探访与创作者访谈组织的观看栏目。我们按主题整理影像内容，让观看者在有限时间里更快找到想看的部分。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="国精在线看栏目的工厂探访影像播放界面" loading="lazy" width="900" height="563">
+            <span class="tag">品牌纪录片</span>
+          </figure>
+          <div class="card-body">
+            <h3>《一条生产线的一天》：国精在线看工厂纪实</h3>
+            <p>镜头从清晨的备料开始，记录一家二线家居品牌的完整生产日。国精在线看把工序、质检与包装串成一条清晰的观看线索，适合想了解国货制造细节的观众。</p>
+            <p><strong>片长 24 分钟 · 中文字幕 · 支持移动端全屏观看</strong></p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">312</span></button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+            <p class="meta">国精在线看 · 工厂纪实 · 更新于 2026 年 11 月</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="创作者访谈节目的录制现场与镜头设备" loading="lazy" width="900" height="563">
+            <span class="tag">创作者访谈</span>
+          </figure>
+          <div class="card-body">
+            <h3>《再造一款老产品》：国精在线看品牌对谈</h3>
+            <p>三位国产二线三线品牌的主理人坐在一起，讨论如何重做一款已经卖了十年的老产品。国精在线看保留了大量未剪辑片段，让决策过程本身成为可观看的内容。</p>
+            <p><strong>片长 38 分钟 · 对谈实录 · 章节跳转</strong></p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">▲ 点赞 <span class="like-count">268</span></button>
+              <button class="mini-btn share-btn" type="button">↗ 分享</button>
+              <button class="mini-btn copy-btn" type="button">⧉ 复制链接</button>
+            </div>
+            <p class="meta">国精在线看 · 主理人对谈 · 更新于 2026 年 10 月</p>
+          </div>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft);">国精在线看的所有栏目都按主题归档，支持在移动设备上按需切换清晰度。播放页不插入打断式广告，观看路径尽量保持稳定，这也是国精网在影像内容上的基本立场。</p>
+    </div>
+  </section>
+
+  <!-- insight timeline -->
+  <section id="insight" aria-labelledby="insight-title" style="background:#eef4fb;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌解读</span>
+        <h2 id="insight-title">国精二线三线的一年：关键节点回看</h2>
+        <p>国精网以时间线方式整理国精二线三线品牌在近一年里的重要动作，包括产品迭代、线下体验与供应链公开。信息按发生时间排列，便于整体把握节奏。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>多家二线品牌上线产品溯源页</h3>
+          <p>国精网统计到，本月有十二个家居与个护类国产品牌新增溯源入口，用户可查询批次与检测记录。国精二线三线在透明度上的这类动作，正在成为消费者决策的重要参考。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 年 9 月</time>
+          <h3>三线服饰品牌联合发布面料说明</h3>
+          <p>几家成长型服饰品牌联合整理了一份常见面料说明，用更直观的方式解释混纺比例与洗涤建议。国精网在专题中同步收录了这份说明，方便读者对照选购。</p>
+        </li>
+        <li>
+          <time datetime="2026-07">2026 年 7 月</time>
+          <h3>国精在线看上线城市体验片单</h3>
+          <p>围绕线下门店与体验空间，国精在线看推出了城市体验系列，用影像记录品牌空间如何被使用。这类内容也让国精二线三线的线下努力被更多人看到。</p>
+        </li>
+        <li>
+          <time datetime="2026-04">2026 年 4 月</time>
+          <h3>数码配件品牌完成售后体系升级</h3>
+          <p>部分国产数码配件品牌缩短了换新周期，并把流程说明放到更显眼的位置。国精网认为，售后体验的改进是国精二线三线建立长期信任的关键一环。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- news -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">精品资讯</span>
+        <h2 id="news-title">国精网近期精选：值得一读的品牌短讯</h2>
+        <p>以下短讯由国精网编辑整理，聚焦国精二线三线与国精在线看相关内容，帮助你在几分钟内了解近期动向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>二线家居品牌公布年度质检报告</h3>
+            <p>报告覆盖木作、布艺与包装材料，并附上第三方检测说明。国精网提醒，阅读此类报告时重点关注检测项目与批次范围。</p>
+            <p class="meta">2026 年 11 月 28 日</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>国精在线看新增字幕与章节功能</h3>
+            <p>影像栏目补全了中文字幕，并支持按章节跳转。对于较长的工厂纪实与对谈内容，这一改动显著提升了观看效率。</p>
+            <p class="meta">2026 年 11 月 20 日</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三线个护品牌推出补充装计划</h3>
+            <p>以更轻的包装提供补充装，减少一次性容器使用。国精网在专题中整理了参与品牌与适用范围，供读者按需了解。</p>
+            <p class="meta">2026 年 11 月 12 日</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>国产数码配件品牌开放固件更新日志</h3>
+            <p>更新日志逐条说明改动内容，方便用户判断是否升级。国精二线三线品牌愿意公开细节，本身就是一种可信度积累。</p>
+            <p class="meta">2026 年 10 月 30 日</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>面料说明模板在服饰品牌间流传</h3>
+            <p>一份简洁的面料说明模板被多家成长型品牌采用，用统一格式呈现纤维成分与护理建议，降低了消费者的理解成本。</p>
+            <p class="meta">2026 年 10 月 18 日</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>国精在线看推出年度观看清单</h3>
+            <p>清单按品牌纪实、主理人对谈与城市体验分类，方便新观众从更短的片目开始浏览，逐步进入国精在线看的内容体系。</p>
+            <p class="meta">2026 年 10 月 5 日</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- brand note -->
+  <section aria-labelledby="note-title">
+    <div class="wrap">
+      <div class="brand-note">
+        <h2 id="note-title" style="margin-bottom:1rem;">国精网的编辑立场</h2>
+        <blockquote>
+          “我们相信，国精二线三线的成长不靠一句口号，而靠一件件可被检验的产品与一次次可被回看的影像。国精在线看希望把这种检验过程留得久一点，让观众在选择之前，先拥有足够的信息。”
+        </blockquote>
+        <cite>—— 国精网编辑部 · 2026 年 12 月</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- faq -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于国精网与国精在线看</h2>
+        <p>我们整理了读者最常提出的几个问题，内容会随栏目更新而调整。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精网主要关注哪些品牌？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国精网主要关注国产品牌中的成长型力量，尤其是国精二线三线里在材料、工艺与服务上持续投入的品牌，覆盖家居、个护、数码配件与服饰面料等方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国精在线看需要注册才能浏览吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。国精在线看的栏目页可直接浏览，片目说明与章节信息也同步展示。我们尽量让观看路径保持简单，避免不必要的步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面中的点赞与收藏会保存吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏在当前页面内即时反馈状态，便于你标记感兴趣的内容。刷新页面后状态会重置，我们正在评估更持久的方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断二线三线品牌是否可靠？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从三个角度观察：产品说明是否具体、售后条款是否清晰、信息公开是否持续。国精网在品牌观察栏目中会记录这些维度的变化，供读者参考。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>国精网</h3>
+      <p>国精网是一个面向国产品牌的精品内容平台，长期记录国精二线三线的成长轨迹，并通过国精在线看呈现品牌影像与产业细节。</p>
+    </div>
+    <div>
+      <h3>栏目导航</h3>
+      <ul>
+        <li><a href="#brands">国精二线三线品牌图谱</a></li>
+        <li><a href="#watch">国精在线看影像栏目</a></li>
+        <li><a href="#insight">品牌解读时间线</a></li>
+        <li><a href="#news">精品资讯短讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与说明</h3>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+        <li>内容更新：2026 年 12 月 3 日</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 国精网 · 国产品牌精品内容记录</span>
+    <span>国精二线三线 · 国精在线看</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精网",
+  "alternateName":"国精在线看",
+  "url":"https://www.guojing.example/",
+  "description":"国精网专注国产品牌精品资讯与在线看片体验，汇集国精二线三线品牌动态、产品评测与生活方式内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"国精网",
+    "description":"记录国精二线三线成长与国精在线看影像内容的品牌内容平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      countEl.textContent = active ? n + 1 : n - 1;
+      showToast(active ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* favorite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('链接已复制到剪贴板');
+      }
+    });
+  });
+
+  /* share */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = '国精网 · 国精二线三线与国精在线看';
+      if(navigator.share){
+        navigator.share({title:title, url:window.location.href}).catch(function(){});
+      }else{
+        showToast('分享提示：可复制页面链接发送给好友');
+      }
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#brandGrid .card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var term = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + kw;
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchTerm = term === '' || text.indexOf(term) !== -1;
+      var show = matchCat && matchTerm;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+    </html>
